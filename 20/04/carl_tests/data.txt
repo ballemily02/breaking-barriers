@@ -1,0 +1,6 @@
+Run, Mass, Velocity (m/s), Momentum (kg m/s), Impulse (Ns),Efficiency
+Pendulum - 12kg, 12, 9.50, 114.00, 112.86, 0.99
+Pendulum - 16kg, 16, 8.27, 132.32, 131.00, 0.99
+Step-in - 12kg, 12, 12.50, 150.00, 148.50, 0.99
+
+

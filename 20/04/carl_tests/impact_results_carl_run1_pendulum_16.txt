@@ -1,0 +1,8 @@
+Impact Analysis Results
+=======================
+
+Hit | Velocity (m/s) | Momentum (kg m/s) | Impulse (Ns) | Efficiency
+--------------------------------------------------------------------
+  1 |      8.272316 |         99.712013 |     0.674637 |   0.006766
+
+Total Impulse: 0.674637 Ns

@@ -1,0 +1,9 @@
+Impulse calculation = mass * acceleration * time
+= 1.0537 * 0.3436 * 9.81 * 0.180669
+= 0.64168 Ns
+
+Momentum = m * v 
+= 1.0537 * 0.609
+= 0.64168 Ns
+
+Impulse efficiency = 0.6168 / 0.6417033 = 99.9 % as predicted
